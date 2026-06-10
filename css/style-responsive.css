@@ -1,0 +1,122 @@
+/* ============================================================
+   ARCHÉO PASSION — style-responsive.css
+   ============================================================ */
+
+/* ============================================================
+   TABLETTE — 1024px
+   ============================================================ */
+@media (max-width: 1024px) {
+  main { padding: 40px 20px; }
+
+  .structure,
+  .structure-inscription {
+    flex-direction: column;
+    gap: 24px;
+    max-width: 600px;
+  }
+
+  .slogan,
+  .slogan-inscription {
+    border-left: none;
+    border-top: 3px solid var(--gold);
+    border-radius: 0 0 6px 6px;
+  }
+}
+
+/* ============================================================
+   MOBILE — 768px
+   ============================================================ */
+@media (max-width: 768px) {
+
+  /* Header */
+  .titre-site { padding: 28px 16px 16px; }
+  .titre-site h1 { font-size: 1.3rem; letter-spacing: 1px; }
+  .titre-site p  { font-size: 0.8rem; letter-spacing: 2px; }
+  .header-image  { max-height: 200px; }
+
+  /* Nav */
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0;
+  }
+
+  nav ul li a {
+    padding: 12px 16px;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+  }
+
+  /* Sommaire */
+  .sommaire {
+    padding: 22px 20px;
+    width: calc(100% - 32px);
+    margin: 24px auto;
+  }
+
+  .sommaire::before { display: none; }
+
+  /* Cards activités */
+  .activites-section { padding: 0 16px 40px; }
+  .cards { grid-template-columns: 1fr; gap: 20px; }
+  .card-content img { height: 160px; }
+
+  /* Accueil cartes */
+  .cartes { grid-template-columns: 1fr; gap: 18px; }
+  .carte-image img { height: 150px; }
+
+  /* À propos valeurs */
+  .valeurs-cards { grid-template-columns: 1fr; }
+
+  /* Formulaires */
+  .cover-page,
+  .structure,
+  .structure-inscription { margin: 30px auto; padding: 0 16px; }
+
+  #form-contact,
+  #form-connexion,
+  .form-inscription { padding: 24px 20px; }
+
+  /* Table admin */
+  #table { padding: 0 16px; }
+  .table thead th,
+  .table tbody td { padding: 10px 10px; font-size: 0.8rem; }
+
+  /* Footer */
+  footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    padding: 24px 16px;
+  }
+
+  /* Iframe carte */
+  .iframe iframe { width: 100%; height: 300px; }
+
+  /* Carousel */
+  .carousel img { height: 220px; object-fit: cover; }
+}
+
+/* ============================================================
+   TRÈS PETIT ÉCRAN — 480px
+   ============================================================ */
+@media (max-width: 480px) {
+
+  .titre-site h1 { font-size: 1.1rem; }
+
+  nav ul li a { padding: 10px 12px; font-size: 0.65rem; }
+
+  .sommaire { padding: 18px 16px; }
+  .presentation { padding: 22px 18px; }
+
+  h1 { font-size: 1.2rem; }
+  h2 { font-size: 1.1rem; }
+
+  .carte-image img { height: 130px; }
+
+  button[type="submit"],
+  .btn.btn-primary { padding: 10px 20px; font-size: 0.75rem; }
+
+  #togglemode { font-size: 0.7rem; padding: 5px 14px; }
+}

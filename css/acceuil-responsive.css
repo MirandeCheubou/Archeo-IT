@@ -1,0 +1,34 @@
+/* ============================================================
+   ARCHÉO PASSION — accueil-responsive.css
+   Responsive spécifique à index.php
+   ============================================================ */
+
+@media (max-width: 768px) {
+
+  .body-acceuil .presentation {
+    padding: 24px 20px;
+  }
+
+  .body-acceuil .presentation::before {
+    display: none;
+  }
+
+  .body-acceuil .presentation h2 {
+    font-size: 1.2rem;
+  }
+
+  .body-acceuil main > h2 {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .body-acceuil .presentation {
+    padding: 18px 16px;
+  }
+
+  .body-acceuil .presentation h2 {
+    font-size: 1.1rem;
+  }
+}

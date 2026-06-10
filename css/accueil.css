@@ -1,0 +1,98 @@
+/* ============================================================
+   ARCHÉO PASSION — accueil.css
+   Styles spécifiques à index.php (page d'accueil)
+   Importe les variables de style.css
+   ============================================================ */
+
+/* Ce fichier étend style.css pour la page d'accueil.
+   Toutes les variables :root et body.night sont dans style.css */
+
+/* Intro de bienvenue */
+.body-acceuil .presentation {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--gold);
+  border-radius: 4px;
+  padding: 36px 40px;
+  margin-bottom: 50px;
+  box-shadow: 0 4px 20px var(--shadow);
+  position: relative;
+  overflow: hidden;
+}
+
+.body-acceuil .presentation::before {
+  content: '🏛';
+  position: absolute;
+  right: 28px;
+  top: 20px;
+  font-size: 4rem;
+  opacity: 0.06;
+  pointer-events: none;
+}
+
+.body-acceuil .presentation h2 {
+  font-family: 'Cinzel', serif;
+  font-size: 1.5rem;
+  color: var(--gold);
+  margin-bottom: 16px;
+}
+
+.body-acceuil .presentation h2::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+  margin-top: 8px;
+}
+
+.body-acceuil .presentation p {
+  font-size: 0.95rem;
+  color: var(--text-dim);
+  line-height: 1.9;
+  max-width: 700px;
+}
+
+/* Connexion statut */
+.body-acceuil > main > p {
+  text-align: right;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  margin-bottom: 20px;
+}
+
+.body-acceuil > main > p a {
+  color: var(--gold);
+}
+
+/* Titre Actualités */
+.body-acceuil main > h2 {
+  font-family: 'Cinzel', serif;
+  font-size: 1.6rem;
+  color: var(--gold);
+  margin-bottom: 28px;
+  text-align: center;
+  position: relative;
+}
+
+.body-acceuil main > h2::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  margin: 10px auto 0;
+}
+
+/* Message "connectez-vous" */
+.image {
+  text-align: center;
+  margin: 30px 0;
+}
+
+/* Section carte maps */
+.body-acceuil .iframe h2 {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
