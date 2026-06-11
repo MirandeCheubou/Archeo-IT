@@ -1,12 +1,7 @@
-/* ============================================================
-   ARCHÉO PASSION — style.css
-   Thème : parchemin / terre / or antique
-   Modes : jour (défaut) + nuit (classe .night sur <body>)
-   ============================================================ */
+
 
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lato:wght@300;400;700&display=swap');
 
-/* --- Variables jour --- */
 :root {
   --bg:           #F5EDD8;
   --bg-card:      #FDF6E3;
@@ -35,7 +30,6 @@
   --transition:   all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* --- Variables nuit --- */
 body.night {
   --bg:           #0F0A05;
   --bg-card:      #1A1008;
@@ -78,9 +72,7 @@ body {
   flex-direction: column;
 }
 
-/* ============================================================
-   HEADER / BANNIÈRE
-   ============================================================ */
+
 .banniere {
   background-color: var(--header-bg);
   position: relative;
@@ -89,7 +81,6 @@ body {
   transition: background-color 0.5s ease;
 }
 
-/* Texture parchemin craquelé sur le header */
 .banniere::before {
   content: '';
   position: absolute;
@@ -101,7 +92,6 @@ body {
   z-index: 0;
 }
 
-/* Ligne dorée décorative en bas du header */
 .banniere::after {
   content: '';
   display: block;
@@ -136,7 +126,6 @@ body {
   font-weight: 300;
 }
 
-/* Bouton jour/nuit */
 #togglemode {
   margin-top: 16px;
   background: transparent;
@@ -157,7 +146,6 @@ body {
   color: var(--brown-dark);
 }
 
-/* Image du header */
 .header-image {
   width: 100%;
   max-height: 320px;
@@ -169,9 +157,7 @@ body {
   filter: brightness(0.55) sepia(0.3);
 }
 
-/* ============================================================
-   NAVIGATION
-   ============================================================ */
+
 nav {
   background: var(--nav-bg);
   position: sticky;
@@ -219,9 +205,7 @@ nav ul li a::after {
 nav ul li a:hover { color: var(--gold-light); }
 nav ul li a:hover::after { transform: translateX(-50%) scaleX(1); }
 
-/* ============================================================
-   MISE EN PAGE GÉNÉRALE
-   ============================================================ */
+
 main {
   flex: 1;
   width: 100%;
@@ -245,7 +229,6 @@ p { color: var(--text); font-size: 0.95rem; }
 a { color: var(--gold); text-decoration: none; transition: color 0.3s; }
 a:hover { color: var(--gold-light); }
 
-/* Séparateur décoratif */
 .divider {
   width: 80px;
   height: 2px;
@@ -253,9 +236,7 @@ a:hover { color: var(--gold-light); }
   margin: 16px auto;
 }
 
-/* ============================================================
-   SOMMAIRE / INTRO BLOCK
-   ============================================================ */
+
 .sommaire {
   background: var(--bg-card);
   border: 1px solid var(--border);
@@ -294,9 +275,7 @@ a:hover { color: var(--gold-light); }
   line-height: 1.8;
 }
 
-/* ============================================================
-   SECTION ACTIVITÉS — CARDS
-   ============================================================ */
+
 .activites-section {
   max-width: 1100px;
   margin: 0 auto;
@@ -381,9 +360,7 @@ a:hover { color: var(--gold-light); }
   border-top: 1px solid var(--border);
 }
 
-/* ============================================================
-   SECTION À PROPOS
-   ============================================================ */
+
 .apropos-section {
   display: flex;
   flex-direction: column;
@@ -449,9 +426,7 @@ a:hover { color: var(--gold-light); }
 .valeur h3 { font-size: 1rem; margin-bottom: 10px; }
 .valeur p { font-size: 0.88rem; color: var(--text-dim); }
 
-/* ============================================================
-   PAGE ACCUEIL — CARTES ACTUALITÉS
-   ============================================================ */
+
 .body-acceuil main {
   padding: 50px 24px 40px;
 }
@@ -561,7 +536,6 @@ a:hover { color: var(--gold-light); }
   margin-top: 8px;
 }
 
-/* Bouton découvrir */
 .btn-decouvrir {
   display: block;
   margin: 20px auto 30px;
@@ -583,11 +557,9 @@ a:hover { color: var(--gold-light); }
   color: var(--bg);
 }
 
-/* Carousel */
 #carousel, .carousel { border-radius: 6px; overflow: hidden; margin: 30px 0; }
 .carousel img { filter: sepia(0.15) brightness(0.85); }
 
-/* Iframe carte */
 .iframe {
   margin: 40px 0;
   text-align: center;
@@ -606,9 +578,7 @@ a:hover { color: var(--gold-light); }
   box-shadow: 0 4px 20px var(--shadow);
 }
 
-/* ============================================================
-   FORMULAIRES — CONTACT & CONNEXION & INSCRIPTION
-   ============================================================ */
+
 .cover-page,
 .structure,
 .structure-inscription {
@@ -737,7 +707,6 @@ button[type="submit"]:hover,
   color: var(--brown-dark) !important;
 }
 
-/* Slogans latéraux sur connexion/inscription */
 .slogan, .slogan-inscription {
   flex: 1;
   padding: 36px 28px;
@@ -762,9 +731,7 @@ button[type="submit"]:hover,
   line-height: 1.8;
 }
 
-/* ============================================================
-   PAGE ADMINISTRATION
-   ============================================================ */
+
 .body-admin main,
 .body-admin > div {
   padding: 20px;
@@ -843,9 +810,7 @@ button[type="submit"]:hover,
 
 .table tbody td form button:hover { background: #B02828 !important; }
 
-/* ============================================================
-   FOOTER
-   ============================================================ */
+
 footer {
   background: var(--footer-bg);
   padding: 30px 24px;
@@ -890,7 +855,6 @@ footer > span {
   font-family: 'Lato', sans-serif;
 }
 
-/* Lien retour */
 .retour {
   display: inline-block;
   margin: 30px 24px;
@@ -908,24 +872,18 @@ footer > span {
   border-bottom-color: var(--gold-light);
 }
 
-/* ============================================================
-   UTILITAIRES
-   ============================================================ */
+
 .form-text a { color: var(--gold); }
 .form-text a:hover { color: var(--gold-light); }
 
-/* Connexion — lien créer un compte */
 #emailHelp.form-text a { font-size: 0.85rem; }
 
-/* Corrections bootstrap en mode archéo */
 .form-control:focus { box-shadow: none !important; }
 .btn-primary { box-shadow: none !important; }
 .carousel-control-prev-icon,
 .carousel-control-next-icon { filter: drop-shadow(0 0 4px rgba(0,0,0,0.8)); }
 
-/* ============================================================
-   ANIMATIONS
-   ============================================================ */
+
 @keyframes fadeUp {
   from { opacity: 0; transform: translateY(30px); }
   to   { opacity: 1; transform: translateY(0); }

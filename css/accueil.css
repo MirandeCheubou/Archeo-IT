@@ -1,13 +1,4 @@
-/* ============================================================
-   ARCHÉO PASSION — accueil.css
-   Styles spécifiques à index.php (page d'accueil)
-   Importe les variables de style.css
-   ============================================================ */
 
-/* Ce fichier étend style.css pour la page d'accueil.
-   Toutes les variables :root et body.night sont dans style.css */
-
-/* Intro de bienvenue */
 .body-acceuil .presentation {
   background: var(--bg-card);
   border: 1px solid var(--border);
@@ -53,7 +44,6 @@
   max-width: 700px;
 }
 
-/* Connexion statut */
 .body-acceuil > main > p {
   text-align: right;
   font-size: 0.85rem;
@@ -84,13 +74,11 @@
   margin: 10px auto 0;
 }
 
-/* Message "connectez-vous" */
 .image {
   text-align: center;
   margin: 30px 0;
 }
 
-/* Section carte maps */
 .body-acceuil .iframe h2 {
   font-size: 1.4rem;
   margin-bottom: 20px;

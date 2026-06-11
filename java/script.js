@@ -10,7 +10,6 @@ document.addEventListener('DOMContentLoaded', () => {
     night: '☾ Nuit'
   };
 
-  // Restaure la préférence sauvegardée
   const savedMode = localStorage.getItem('archeo-mode');
   if (savedMode === 'night') {
     body.classList.add('night');
